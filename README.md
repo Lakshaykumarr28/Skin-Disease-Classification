@@ -18,38 +18,37 @@ This flowchart describes the end-to-end pipeline from the raw HAM10000 dataset t
 ### Ensemble Learning Techniques
 
 #### Average Ensemble
-![[Average Ensemble Algo.png]]
+![Average Ensemble Algorithm](Average%20Ensemble%20Algo.png)
 
 
 #### Gradient Boosting Ensemble
-![[Gradient Boosting Ensemble Algo.png]]
+![Gradient Boosting Ensemble Algorithm](Gradient%20Boosting%20Ensemble%20Algo.png)
 
 #### XGBoost Ensemble
-![[XGBoost ensemble Algo.png]]
-
+![XGBoost Ensemble Algorithm](XGBoost%20ensemble%20Algo.png)
 ## Performance Evaluation
 
 ### Average Ensemble
 
 The AUC-ROC Curve for Average Ensemble:
-![[ROC-AUC-average ensemble.png]]
+![ROC-AUC Average Ensemble](ROC-AUC-average%20ensemble.png)
 
 The Confusion Matrix:
-![[Average Ensemble CM.png]]
+![Average Ensemble Confusion Matrix](Average%20Ensemble%20CM.png)
 
 
 ### Gradient Boosting Ensemble
 
 The AUC-ROC curve:
-![[ROC-AUC-GB ensemble.png]]
+![ROC-AUC Gradient Boosting Ensemble](ROC-AUC-GB%20ensemble.png)
 
 The Confusion Matrix:
-![[Gradient Boosting Ensemble CM.png]]
+![Gradient Boosting Ensemble Confusion Matrix](Gradient%20Boosting%20Ensemble%20CM.png)
 
 ### XGBoost Ensemble
 
 The AUC-ROC Curve:
-![[ROC-AUC-XGBoost ensemble.png]]
+![ROC-AUC XGBoost Ensemble](ROC-AUC-XGBoost%20ensemble.png)
 
 The Confusion Matrix:
-![[XGBoost Ensemble CM.png]]
+![XGBoost Ensemble Confusion Matrix](XGBoost%20Ensemble%20CM.png)

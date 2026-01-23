@@ -13,7 +13,7 @@ The project follows a systematic approach from data ingestion to classification.
 ### System Architecture Flow
 
 This flowchart describes the end-to-end pipeline from the raw HAM10000 dataset to the final prediction.
-![Methodology Flowchart](methodology flowchart.png)
+![Methodology Flowchart](methodology%20flowchart.png)
 
 ### Ensemble Learning Techniques
 
